@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALL SANS</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:radial-gradient(circle,#240000,#080808);
+color:white;
+overflow-x:hidden;
+}
+
+.page{
+display:none;
+min-height:100vh;
+padding:20px;
+}
+
+.active{
+display:block;
+}
+
+.container{
+max-width:500px;
+margin:auto;
+padding-top:100px;
+}
+
+.card{
+background:rgba(255,0,0,0.05);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,0,0,0.3);
+border-radius:25px;
+padding:25px;
+text-align:center;
+box-shadow:0 0 25px rgba(255,0,0,.4);
+}
+
+.profile-box{
+position:relative;
+display:inline-block;
+animation:float 3s ease-in-out infinite;
+}
+
+.profile{
+width:130px;
+height:130px;
+border-radius:50%;
+border:3px solid #ff0000;
+box-shadow:0 0 25px #ff0000;
+object-fit:cover;
+}
+
+.verify{
+position:absolute;
+right:5px;
+bottom:10px;
+width:30px;
+height:30px;
+background:#2196f3;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+border:2px solid white;
+font-size:15px;
+font-weight:bold;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0);}
+}
+
+h1{
+margin-top:15px;
+color:#ff4d4d;
+text-shadow:0 0 15px red;
+}
+
+.desc{
+margin-top:10px;
+opacity:.8;
+}
+
+.menu-btn{
+width:100%;
+padding:18px;
+margin-top:15px;
+border:none;
+border-radius:18px;
+background:rgba(255,0,0,.08);
+border:1px solid rgba(255,0,0,.4);
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+.menu-btn:hover{
+background:red;
+box-shadow:0 0 20px red;
+}
+
+.top-btn{
+position:fixed;
+top:20px;
+right:20px;
+display:flex;
+gap:10px;
+z-index:999;
+}
+
+.circle-btn{
+width:50px;
+height:50px;
+border-radius:50%;
+border:none;
+background:rgba(255,0,0,.15);
+color:white;
+font-size:22px;
+cursor:pointer;
+border:1px solid red;
+}
+
+.back{
+position:absolute;
+left:15px;
+top:15px;
+padding:10px 15px;
+background:red;
+border:none;
+border-radius:10px;
+color:white;
+cursor:pointer;
+}
+
+.product{
+background:#111;
+padding:15px;
+margin-top:15px;
+border-radius:15px;
+border:1px solid red;
+}
+
+.buy{
+margin-top:10px;
+width:100%;
+padding:12px;
+background:red;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+.copy{
+background:red;
+padding:12px;
+margin-top:10px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.contact-btn{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:15px;
+margin-top:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.9);
+justify-content:center;
+align-items:center;
+flex-direction:column;
+z-index:9999;
+}
+
+.modal img{
+max-width:90%;
+border-radius:15px;
+}
+
+.download{
+margin-top:20px;
+background:red;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:10px;
+}
+
+.footer{
+text-align:center;
+margin-top:30px;
+opacity:.7;
+}
+
+.icon{
+color:transparent;
+-webkit-text-stroke:1px white;
+}
+</style>
+</head>
+<body>
+
+<audio id="music">
+<source src="https://files.catbox.moe/vmbn3p.mp3" type="audio/mp3">
+</audio>
+
+<div class="top-btn">
+<button class="circle-btn" onclick="toggleSound()">♫</button>
+</div>
+
+<!-- HOME -->
+<div id="home" class="page active">
+
+<div class="container">
+
+<div class="card">
+
+<div class="profile-box">
+<img src="https://files.catbox.moe/2s7igb.png" class="profile">
+<div class="verify">✓</div>
+</div>
+
+<h1>Hello, Have a Nice Day!</h1>
+<h1>Selamat Datang di Website ALL SANS</h1>
+
+<p class="desc">
+Produk - Payment - My Suport - Contact - Donate
+</p>
+
+</div>
+
+<button class="menu-btn" onclick="openPage('produk')">⬡ Produk</button>
+<button class="menu-btn" onclick="openPage('payment')">⬡ Payment</button>
+<button class="menu-btn" onclick="openPage('support')">⬡ My Support</button>
+<button class="menu-btn" onclick="openPage('contact')">⬡ Contact</button>
+<button class="menu-btn" onclick="window.open('https://sociabuzz.com/soaciabuzzallbotzz/support')">⬡ Donate</button>
+
+<div class="footer">
+© 2026 DIGITAL MARKET ALL SANS TERPERCAYA
+</div>
+
+</div>
+</div>
+
+<!-- PRODUK -->
+<div id="produk" class="page">
+
+<button class="back" onclick="openPage('home')">← Kembali</button>
+
+<h1>Produk ALL SANS</h1>
+
+<div class="product">
+<h2>MURLOG</h2>
+<p>1. Bisa punya banyak bahan</p>
+<p>2. Bisa open MURLOG</p>
+<p>3. Bisa open JASLOG</p>
+<p>4. Dapat banyak bahan</p>
+<button class="buy" onclick="beli('MURLOG')">BELI MURLOG</button>
+</div>
+
+<div class="product">
+<h2>MURSUN</h2>
+<p>1. Bisa open MURSUN</p>
+<p>2. Bisa open JASUN</p>
+<p>3. Bisa suntik sepuasnya</p>
+<button class="buy" onclick="beli('MURSUN')">BELI MURSUN</button>
+</div>
+
+<div class="product">
+<h2>MURNOK</h2>
+<p>1. Bisa open NOKOS</p>
+<p>2. Bisa jualan NOKOS</p>
+<p>3. Dapat banyak web NOKO</p>
+<button class="buy" onclick="beli('MURNOK')">BELI MURNOK</button>
+</div>
+
+<div class="product">
+<h2>MURBAND</h2>
+<p>1. Dapat bahan</p>
+<p>2. Bisa open jasa band</p>
+<p>3. Bisa open murband</p>
+<p>4. Bisa band sesuka hati</p>
+<button class="buy" onclick="beli('MURBAND')">BELI MURBAND</button>
+</div>
+
+<div class="product">
+<h2>MURBADAK</h2>
+<p>1. Bisa badakin WA</p>
+<p>2. Bisa jasa badak WA</p>
+<p>3. Dapat file badak</p>
+<button class="buy" onclick="beli('MURBADAK')">BELI MURBADAK</button>
+</div>
+
+</div>
+
+<!-- PAYMENT -->
+<div id="payment" class="page">
+
+<button class="back" onclick="openPage('home')">← Kembali</button>
+
+<h1>Payment</h1>
+
+<div class="copy" onclick="copyText('083140875103')">
+💰 DANA : 083140875103
+</div>
+
+<div class="copy" onclick="copyText('083140875103')">
+💰 GOPAY : 083140875103
+</div>
+
+<div class="copy" onclick="showQR()">
+📷 QRIS
+</div>
+
+</div>
+
+<!-- SUPPORT -->
+<div id="support" class="page">
+
+<button class="back" onclick="openPage('home')">← Kembali</button>
+
+<h1>My Support</h1>
+
+<div class="product">
+Allah SWT
+</div>
+
+<div class="product">
+Orang Tua
+</div>
+
+<div class="product">
+Kawan-Kawan
+</div>
+
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="page">
+
+<button class="back" onclick="openPage('home')">← Kembali</button>
+
+<h1>Contact</h1>
+
+<a class="contact-btn" href="https://wa.me/6285789884293">
+🟢 WhatsApp ALL
+</a>
+
+<a class="contact-btn" href="https://wa.me/6285857701778">
+🟢 WhatsApp SIFF
+</a>
+
+</div>
+
+<!-- QRIS -->
+<div class="modal" id="qris">
+
+<img src="https://files.catbox.moe/w48p01.jpeg">
+
+<a class="download"
+href="https://files.catbox.moe/w48p01.jpeg"
+download>
+DOWNLOAD QRIS
+</a>
+
+<br><br>
+
+<button class="buy" onclick="closeQR()">Tutup</button>
+
+</div>
+
+<script>
+
+function openPage(id){
+document.querySelectorAll('.page').forEach(p=>{
+p.classList.remove('active');
+});
+document.getElementById(id).classList.add('active');
+window.scrollTo(0,0);
+}
+
+function beli(nama){
+alert("MEMBELI PRODUK " + nama);
+openPage('payment');
+}
+
+function copyText(text){
+navigator.clipboard.writeText(text);
+alert("Berhasil disalin : " + text);
+}
+
+function showQR(){
+document.getElementById('qris').style.display='flex';
+}
+
+function closeQR(){
+document.getElementById('qris').style.display='none';
+}
+
+let musik=document.getElementById("music");
+
+function toggleSound(){
+if(musik.paused){
+musik.play();
+}else{
+musik.pause();
+}
+}
+
+</script>
+
+</body>
+</html>
